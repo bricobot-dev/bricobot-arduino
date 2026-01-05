@@ -1,0 +1,62 @@
+# =========================
+# macOS
+# =========================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# =========================
+# Arduino build files
+# =========================
+*.elf
+*.hex
+*.bin
+*.map
+*.eep
+
+# Arduino IDE 1.x
+*.ino~
+*.pde~
+build/
+debug/
+
+# Arduino IDE 2.x
+.sketch/
+**/.arduinoIDE/
+
+# =========================
+# Arduino libraries
+# =========================
+libraries/*/examples/
+libraries/*/.git/
+
+# =========================
+# VS Code / PlatformIO (optional but common)
+# =========================
+.vscode/
+.pio/
+.platformio/
+
+# =========================
+# C/C++ build artifacts
+# =========================
+*.o
+*.a
+*.d
+*.so
+*.out
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Temporary files
+# =========================
+*.tmp
+*.swp
+*.bak
